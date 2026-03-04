@@ -1,0 +1,25 @@
+{
+  "name": "agentation-extension",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Chrome Extension to toggle Agentation visual feedback on any web page",
+  "scripts": {
+    "dev": "npm run build:popup && BUILD_TARGET=content vite build --watch",
+    "build": "npm run build:popup && npm run build:content",
+    "build:popup": "vite build",
+    "build:content": "BUILD_TARGET=content vite build"
+  },
+  "dependencies": {
+    "agentation": "^2.2.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.287",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "typescript": "^5.7.0",
+    "vite": "^6.1.0"
+  }
+}
